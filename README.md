@@ -5,7 +5,7 @@
 
 I build and test embedded software for sensing and control. My master's thesis at Hochschule Bremerhaven focused on measuring objects with stereo vision. I also work on spacecraft software and automated testing.
 
-[LinkedIn](https://www.linkedin.com/in/hardik-dudhat/) · [Selected projects](#selected-projects) · [My path](#my-path) · [Open source](#open-source) · [Project evidence](evidence.md)
+**[Portfolio ↗](https://dudhathardik.github.io/)** · [LinkedIn](https://www.linkedin.com/in/hardik-dudhat/) · [Selected projects](#selected-projects) · [My path](#my-path) · [Open source](#open-source) · [Project evidence](evidence.md)
 
 ## Selected projects
 
@@ -39,6 +39,10 @@ I built a Flutter app that groups transactions by day and shows each day's share
 
 [Weekly chart code](https://github.com/dudhathardik/Expense_App/blob/master/lib/widget/chart.dart) · [Transaction entry](https://github.com/dudhathardik/Expense_App/blob/master/lib/widget/new_Transaction.dart)
 
+### [jobpipe](https://github.com/dudhathardik/jobpipe)
+
+I built a local dashboard for job discovery, application tracking and tailored résumés. [Explore the project](https://dudhathardik.github.io/#jobpipe)
+
 ## My path
 
 - **2016–2020 · Gujarat Technological University** — I studied electrical engineering and power electronics.
@@ -46,6 +50,7 @@ I built a Flutter app that groups transactions by day and shows each day's share
 - **2023–2026 · Hochschule Bremerhaven** — During my M.Sc. in Embedded Systems Design, I measured floor heights with an ATmega32 and an accelerometer, worked on crane control and built my stereo vision pipeline.
 - **From 2024 · Koinon, Technical University of Munich** — I developed a module that calculates teaching workloads. Automated tests in GitLab CI cut manual testing effort by about half.
 - **2026 · Personal engineering project** — I built a C99 spacecraft software simulator and linked each requirement to its implementation and tests.
+- **January 2027 · jobpipe** — I published a Python and Flask dashboard for reviewing job opportunities and managing applications.
 
 ## Open source
 
@@ -63,4 +68,4 @@ I built a Flutter app that groups transactions by day and shows each day's share
 | Software verification | pytest, gcov, cppcheck, PHPUnit, Codeception, GitLab CI |
 | Applications | Java, PHP, REST APIs, MySQL, Flutter, Dart |
 
-[All repositories](https://github.com/dudhathardik?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/hardik-dudhat/)
+[Portfolio](https://dudhathardik.github.io/) · [All repositories](https://github.com/dudhathardik?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/hardik-dudhat/)
