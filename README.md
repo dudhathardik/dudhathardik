@@ -3,9 +3,16 @@
   <img src="assets/hero.webp" width="100%" alt="Hardik Dudhat | Embedded systems and software verification">
 </picture>
 
-I build and test embedded software for sensing and control. My master's thesis at Hochschule Bremerhaven focused on measuring objects with stereo vision. I also work on spacecraft software and automated testing.
+I build embedded systems, automate software tests and check AI outputs against source data. My master’s thesis at Hochschule Bremerhaven focused on measuring objects with stereo vision.
 
-**[Portfolio ↗](https://dudhathardik.github.io/)** · [LinkedIn](https://www.linkedin.com/in/hardik-dudhat/) · [Selected projects](#selected-projects) · [My path](#my-path) · [Open source](#open-source) · [Project evidence](evidence.md)
+**[Portfolio ↗](https://dudhathardik.github.io/)** · [Testing & AI](https://dudhathardik.github.io/#testing) · [LinkedIn](https://www.linkedin.com/in/hardik-dudhat/) · [Selected projects](#selected-projects) · [My path](#my-path) · [Open source](#open-source) · [Project evidence](evidence.md)
+
+## Testing and applied AI
+
+- **Test automation at TUM** — I integrated PHPUnit and Codeception tests into GitLab CI, cutting manual testing effort by about half.
+- **Embedded verification** — I traced 69 spacecraft software requirements to code and tests, including a [recovery test after a corrupt command](https://github.com/dudhathardik/ecss-pus-flight-software/blob/main/tests/integration/test_robustness.py).
+- **Browser testing** — I used Playwright to [verify form filling in Chromium](https://github.com/dudhathardik/jobpipe/blob/main/tests/test_autofill_browser.py) and check that the form stays unsubmitted.
+- **AI-assisted writing** — In jobpipe, I give the model source facts and ask it to cite the original résumé bullet for each rewrite. [Automated checks](https://github.com/dudhathardik/jobpipe/blob/main/tests/test_doc_claims.py) flag unsupported skills, exaggerated experience and altered figures for human review.
 
 ## Selected projects
 
@@ -65,7 +72,8 @@ I built a local dashboard for job discovery, application tracking and tailored r
 | --- | --- |
 | Embedded systems | C, ARM Linux, ATmega32, Xilinx Zynq, UART, MATLAB, Simulink |
 | Computer vision | Python, YOLO11, OpenCV, CUDA, ZED SDK, NVIDIA Jetson |
-| Software verification | pytest, gcov, cppcheck, PHPUnit, Codeception, GitLab CI |
+| Software verification | pytest, Playwright, gcov, cppcheck, PHPUnit, Codeception, GitLab CI, GitHub Actions |
+| Applied AI | Claude, Gemini, prompt design, structured outputs, source attribution and claim verification |
 | Applications | Java, PHP, REST APIs, MySQL, Flutter, Dart |
 
 [Portfolio](https://dudhathardik.github.io/) · [All repositories](https://github.com/dudhathardik?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/hardik-dudhat/)
